@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Static website deployed on GitHub Pages" />
+  <title>Static Site</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      background: #f9fafb;
+    }
+    header {
+      background: #111827;
+      color: #ffffff;
+      padding: 1.5rem 2rem;
+    }
+    header nav a {
+      color: #93c5fd;
+      margin-right: 1.25rem;
+      text-decoration: none;
+    }
+    header nav a:hover { text-decoration: underline; }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Static Website</h1>
+    <nav aria-label="Primary Navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>Welcome</h2>
+      <p>This static HTML5 and CSS3 site is structured and tested for hosting on GitHub Pages.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Lab Deliverables</h2>
+      <p>Upload <code>index.html</code> and supporting assets to a GitHub repository, then enable Pages under <strong>Settings &rarr; Pages</strong> (Deploy from a branch &rarr; <code>main</code> / <code>/ (root)</code>).</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 Static Web Lab | Hosted on GitHub Pages</p>
+  </footer>
+</body>
+</html>
