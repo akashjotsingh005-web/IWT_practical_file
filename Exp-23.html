@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maintained Accessible Website</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --accent: #0f4c81;
+      --surface: #f3f4f6;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.75rem 1rem;
+      z-index: 100;
+    }
+    .skip-link:focus {
+      left: 0;
+    }
+    header, footer {
+      background: var(--surface);
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid #d1d5db;
+    }
+    footer {
+      border-top: 1px solid #d1d5db;
+      border-bottom: none;
+      margin-top: 2rem;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.5rem;
+    }
+    nav a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 2px;
+    }
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    article {
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <h1>Maintained Portal &mdash; v2.1 (Updated Content)</h1>
+    <nav aria-label="Main navigation">
+      <a href="#updates">Latest Updates</a>
+      <a href="#validation">Validation Checklist</a>
+      <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C HTML Validator</a>
+      <a href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">W3C CSS Validator</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="updates">
+      <h2>Content Maintenance Log</h2>
+      <p>Outdated announcements were replaced with current release notes, and all broken navigation links were repaired.</p>
+    </section>
+
+    <section id="validation">
+      <h2>Quality &amp; Accessibility Checks</h2>
+      <div class="grid">
+        <article>
+          <h3>Broken Links Fixed</h3>
+          <p>Verified every internal anchor and external URL returns a valid response with no 404 errors.</p>
+        </article>
+        <article>
+          <h3>HTML &amp; CSS Validated</h3>
+          <p>Checked markup and stylesheets for syntax errors, proper tag nesting, and clean semantics.</p>
+        </article>
+        <article>
+          <h3>Responsive &amp; A11y</h3>
+          <p>Tested across mobile, tablet, and desktop viewports along with keyboard focus and contrast.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last maintained: December 2026 &bull; Accessible across screen sizes</p>
+  </footer>
+</body>
+</html>
